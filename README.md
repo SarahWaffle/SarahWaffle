@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi everyone, I'm SarahWaffle 🎲
 
-<!--
-**SarahWaffle/SarahWaffle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer. Building one commit at a time.
 
-Here are some ideas to get you started:
+I'm a web developer. Code is poetry.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+
+- 🔨 Building a self-hosted dashboard
+- 📚 Learning Java and TypeScript
+
+## About me
+
+- 🌱 Learning Malay and German
+- ⚡ Big on fantasy books
+- 🔭 Currently building a small CLI tool
+
+## Away from the keyboard
+
+- Enjoys fermentation and synths
+- Usually outside when the weather cooperates
+
+## Toolbox
+
+- `TypeScript, React & Node.js`
+- `C++ & Python`
+- `Kotlin`
+- `Bash`
+- `Python & FastAPI`
+- `Rust`
+
+---
+
+_The best way to predict the future is to invent it. — Alan Kay_
